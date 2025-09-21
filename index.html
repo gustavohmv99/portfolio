@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-lang-key="pageTitle">Currículo | Seu Nome</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #121212;
+            color: #E0E0E0;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -2.75rem;
+            top: 0;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background-color: #1a1a1a;
+            border: 4px solid #4F46E5;
+        }
+        .timeline-line {
+            position: absolute;
+            left: -2.2rem;
+            top: 20px;
+            bottom: 0;
+            width: 2px;
+            background-color: #374151;
+        }
+        .tag {
+            background-color: #374151;
+            color: #D1D5DB;
+            font-size: 0.75rem;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            display: inline-block;
+            margin: 0.125rem;
+            transition: all 0.2s ease-in-out;
+        }
+        .tag:hover {
+            background-color: #4F46E5;
+            color: #FFFFFF;
+        }
+        .section-title {
+            border-bottom: 2px solid #4F46E5;
+            padding-bottom: 0.5rem;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <div class="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 py-12 md:py-20">
+
+        <!-- Header -->
+        <header class="flex flex-col md:flex-row justify-between items-start md:items-center mb-12">
+            <div>
+                <h1 class="text-4xl md:text-5xl font-bold text-white" data-lang-key="userName">Seu Nome</h1>
+                <p class="text-xl md:text-2xl text-indigo-400 mt-1" data-lang-key="userTitle">Software Engineer</p>
+            </div>
+            <div class="mt-4 md:mt-0 flex items-center space-x-4">
+                <button id="lang-toggle" class="bg-gray-700 hover:bg-indigo-600 text-white font-bold py-2 px-4 rounded-lg transition-colors duration-300">
+                    Switch to English
+                </button>
+            </div>
+        </header>
+
+        <main class="space-y-16">
+
+            <!-- About Section -->
+            <section>
+                <h2 class="text-2xl font-bold text-white section-title mb-6" data-lang-key="aboutTitle">Sobre Mim</h2>
+                <p class="text-lg text-gray-300 leading-relaxed" data-lang-key="aboutText">
+                    Engenheiro de Software com foco em desenvolvimento de microsserviços e arquitetura de sistemas na nuvem (AWS). Tenho experiência em todo o ciclo de vida do desenvolvimento, desde a concepção e arquitetura até a implementação, testes e deploy em ambientes Kubernetes. Sou comunicativo, proativo e estou sempre em busca de novos conhecimentos para aplicar em desafios práticos. Tenho facilidade para colaborar em equipe, tanto oferecendo ajuda quanto buscando auxílio para resolver problemas de forma eficiente.
+                </p>
+            </section>
+
+            <!-- Experience Section -->
+            <section>
+                <h2 class="text-2xl font-bold text-white section-title mb-8" data-lang-key="experienceTitle">Experiência Profissional</h2>
+                <div class="relative pl-12">
+                    <div class="timeline-line"></div>
+                    
+                    <div class="mb-12 relative timeline-item">
+                        <p class="text-sm text-indigo-400 font-medium" data-lang-key="interDate2">Agosto 2025 – Presente</p>
+                        <h3 class="text-xl font-bold text-white" data-lang-key="interCompany">Inter & Co</h3>
+                        <p class="font-medium text-gray-300" data-lang-key="interRole2">Tech Assistant (Software Engineer)</p>
+                        <ul class="mt-2 text-gray-400 list-disc list-inside space-y-1">
+                            <li data-lang-key="interDesc1">Desenvolvimento de microsserviços para a plataforma de motor de crédito com integração contínua na AWS.</li>
+                            <li data-lang-key="interDesc2">Implementação de políticas de crédito e suporte para os motores de análise.</li>
+                            <li data-lang-key="interDesc3">Desenvolvimento de novas arquiteturas para análise de crédito na nuvem.</li>
+                            <li data-lang-key="interDesc4">Criação de frameworks, testes para APIs internas e deploy de serviços em Kubernetes.</li>
+                        </ul>
+                        <div class="mt-4 flex flex-wrap">
+                            <span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Boto3</span><span class="tag">AWS</span><span class="tag">S3</span><span class="tag">RDS</span><span class="tag">Mongo</span><span class="tag">DocumentDB</span><span class="tag">DynamoDB</span><span class="tag">SQS</span><span class="tag">SNS</span><span class="tag">Kubernetes</span><span class="tag">KMS</span><span class="tag">Pandas</span><span class="tag">Gitlab</span><span class="tag">Jira</span>
+                        </div>
+                    </div>
+
+                    <div class="mb-12 relative timeline-item">
+                        <p class="text-sm text-indigo-400 font-medium" data-lang-key="interDate1">Abril 2024 – Agosto 2025</p>
+                        <h3 class="text-xl font-bold text-white" data-lang-key="interCompany">Inter & Co</h3>
+                        <p class="font-medium text-gray-300" data-lang-key="interRole1">Estagiário de Engenharia de Software</p>
+                        <p class="mt-2 text-gray-400" data-lang-key="interDescSame">Exerceu as mesmas responsabilidades do cargo atual, focando no desenvolvimento e manutenção da plataforma de motor de crédito.</p>
+                    </div>
+                    
+                    <div class="mb-12 relative timeline-item">
+                        <p class="text-sm text-indigo-400 font-medium" data-lang-key="mapasDate">Agosto 2022 – Setembro 2023</p>
+                        <h3 class="text-xl font-bold text-white" data-lang-key="mapasTitle">Iniciação Científica - Projeto MAPAS (UFMG)</h3>
+                        <ul class="mt-2 text-gray-400 list-disc list-inside space-y-1">
+                            <li data-lang-key="mapasDesc1">Manutenção de banco de dados geográficos e desenvolvimento de Plug-ins para QGIS em Python.</li>
+                        </ul>
+                         <div class="mt-4 flex flex-wrap">
+                            <span class="tag">Python</span><span class="tag">QGIS</span><span class="tag">GeoNetwork</span>
+                        </div>
+                    </div>
+                    
+                    <div class="relative timeline-item">
+                        <p class="text-sm text-indigo-400 font-medium" data-lang-key="ijrDate">Junho 2020 – Janeiro 2021</p>
+                        <h3 class="text-xl font-bold text-white" data-lang-key="ijrTitle">Assessor de Projetos - Informática Júnior (Empresa Júnior)</h3>
+                         <ul class="mt-2 text-gray-400 list-disc list-inside space-y-1">
+                            <li data-lang-key="ijrDesc1">Desenvolvimento de websites e sistemas web utilizando metodologias ágeis (Scrum, Kanban).</li>
+                        </ul>
+                        <div class="mt-4 flex flex-wrap">
+                             <span class="tag">Python</span><span class="tag">Flask</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Wordpress</span><span class="tag">SCRUM</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Education Section -->
+            <section>
+                <h2 class="text-2xl font-bold text-white section-title mb-8" data-lang-key="educationTitle">Formação Acadêmica</h2>
+                <div class="space-y-8">
+                     <div>
+                        <p class="text-sm text-indigo-400" data-lang-key="isDate">2025 - Presente</p>
+                        <h3 class="text-lg font-bold text-white" data-lang-key="degreeIS">Bacharelado em Sistemas de Informação</h3>
+                        <p class="font-medium text-gray-400" data-lang-key="university">Universidade Federal de Minas Gerais (UFMG)</p>
+                    </div>
+                     <div>
+                        <p class="text-sm text-indigo-400" data-lang-key="csDate">2020 - 2025</p>
+                        <h3 class="text-lg font-bold text-white" data-lang-key="degreeCS">Bacharelado em Ciência da Computação (Não Concluído)</h3>
+                        <p class="font-medium text-gray-400" data-lang-key="university">Universidade Federal de Minas Gerais (UFMG)</p>
+                    </div>
+                    <div>
+                        <p class="text-sm text-indigo-400">2015 - 2017</p>
+                        <h3 class="text-lg font-bold text-white" data-lang-key="degreeChem">Técnico em Química Integrado ao Ensino Médio</h3>
+                        <p class="font-medium text-gray-400" data-lang-key="highSchool">Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG)</p>
+                        <p class="mt-1 text-gray-500" data-lang-key="chemInternship">Incluindo estágio em manutenção de laboratório, preparação de substâncias e ensaios analíticos (2018).</p>
+                    </div>
+                </div>
+            </section>
+            
+             <!-- Courses & Languages Section -->
+            <section>
+                <h2 class="text-2xl font-bold text-white section-title mb-8" data-lang-key="coursesTitle">Cursos e Idiomas</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-lg font-bold text-white mb-2" data-lang-key="udemyTitle">Cursos Relevantes (Udemy)</h3>
+                        <ul class="list-disc list-inside text-gray-400 space-y-1">
+                            <li data-lang-key="udemyCourse1">100 Days of Code: The Complete Python Bootcamp</li>
+                            <li data-lang-key="udemyCourse2">100 Days of Code: The Complete Full-Stack Web Development</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold text-white mb-2" data-lang-key="languagesTitle">Idiomas</h3>
+                        <ul class="list-disc list-inside text-gray-400 space-y-1">
+                            <li data-lang-key="portuguese">Português (Nativo)</li>
+                            <li data-lang-key="english">Inglês (Avançado, Cursos de 2012-2016)</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script>
+        const langToggle = document.getElementById('lang-toggle');
+        let currentLang = 'pt';
+
+        const translations = {
+            pt: {
+                pageTitle: "Currículo | Gustavo Henrique",
+                userName: "Gustavo Henrique Modesto Vasconcelos",
+                userTitle: "Engenheiro de Software",
+                aboutTitle: "Sobre Mim",
+                aboutText: "Engenheiro de Software com foco em desenvolvimento de microsserviços e arquitetura de sistemas na nuvem (AWS). Tenho experiência em todo o ciclo de vida do desenvolvimento, desde a concepção e arquitetura até a implementação, testes e deploy em ambientes Kubernetes. Sou comunicativo, proativo e estou sempre em busca de novos conhecimentos para aplicar em desafios práticos. Tenho facilidade para colaborar em equipe, tanto oferecendo ajuda quanto buscando auxílio para resolver problemas de forma eficiente.",
+                experienceTitle: "Experiência Profissional",
+                interDate2: "Agosto 2025 – Presente",
+                interCompany: "Inter & Co",
+                interRole2: "Tech Assistant (Engenheiro de Software)",
+                interDesc1: "Desenvolvimento de microsserviços para a plataforma de motor de crédito com integração contínua na AWS.",
+                interDesc2: "Implementação de políticas de crédito e suporte para os motores de análise.",
+                interDesc3: "Desenvolvimento de novas arquiteturas para análise de crédito na nuvem.",
+                interDesc4: "Criação de frameworks, testes para APIs internas e deploy de serviços em Kubernetes.",
+                interDate1: "Abril 2024 – Agosto 2025",
+                interRole1: "Estagiário de Engenharia de Software",
+                interDescSame: "Exerceu as mesmas responsabilidades do cargo atual, focando no desenvolvimento e manutenção da plataforma de motor de crédito.",
+                mapasDate: "Agosto 2022 – Setembro 2023",
+                mapasTitle: "Iniciação Científica - Projeto MAPAS (UFMG)",
+                mapasDesc1: "Manutenção de banco de dados geográficos e desenvolvimento de Plug-ins para QGIS em Python.",
+                ijrDate: "Junho 2020 – Janeiro 2021",
+                ijrTitle: "Assessor de Projetos - Informática Júnior (Empresa Júnior)",
+                ijrDesc1: "Desenvolvimento de websites e sistemas web utilizando metodologias ágeis (Scrum, Kanban).",
+                educationTitle: "Formação Acadêmica",
+                isDate: "2025 - Presente",
+                degreeIS: "Bacharelado em Sistemas de Informação",
+                csDate: "2020 - 2025",
+                degreeCS: "Bacharelado em Ciência da Computação (Não Concluído)",
+                university: "Universidade Federal de Minas Gerais (UFMG)",
+                degreeChem: "Técnico em Química Integrado ao Ensino Médio",
+                highSchool: "Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG)",
+                chemInternship: "Incluindo estágio em manutenção de laboratório, preparação de substâncias e ensaios analíticos (2018).",
+                coursesTitle: "Cursos e Idiomas",
+                udemyTitle: "Cursos Relevantes (Udemy)",
+                udemyCourse1: "100 Days of Code: The Complete Python Bootcamp",
+                udemyCourse2: "100 Days of Code: The Complete Full-Stack Web Development",
+                languagesTitle: "Idiomas",
+                portuguese: "Português (Nativo)",
+                english: "Inglês (Avançado, Cursos de 2012-2016)",
+            },
+            en: {
+                pageTitle: "Resume | Gustavo Henrique",
+                userName: "Gustavo Henrique Modesto Vasconcelos",
+                userTitle: "Software Engineer",
+                aboutTitle: "About Me",
+                aboutText: "Software Engineer focused on microservices development and cloud systems architecture (AWS). I have experience across the entire development lifecycle, from conception and architecture to implementation, testing, and deployment in Kubernetes environments. I am a communicative, proactive professional, always seeking new knowledge to apply to practical challenges. I excel at team collaboration, both in offering and seeking assistance to solve problems efficiently.",
+                experienceTitle: "Professional Experience",
+                interDate2: "August 2025 – Present",
+                interCompany: "Inter & Co",
+                interRole2: "Tech Assistant (Software Engineer)",
+                interDesc1: "Development of microservices for the credit engine platform with continuous integration in AWS.",
+                interDesc2: "Implementation of credit policies and support for analysis engines.",
+                interDesc3: "Development of new architectures for credit analysis in the cloud.",
+                interDesc4: "Creation of frameworks, tests for internal APIs, and deployment of services in Kubernetes.",
+                interDate1: "April 2024 – August 2025",
+                interRole1: "Software Engineer Intern",
+                interDescSame: "Held the same responsibilities as the current position, focusing on the development and maintenance of the credit engine platform.",
+                mapasDate: "August 2022 – September 2023",
+                mapasTitle: "Scientific Initiation - MAPAS Project (UFMG)",
+                mapasDesc1: "Maintenance of geographic databases and development of QGIS Plug-ins in Python.",
+                ijrDate: "June 2020 – January 2021",
+                ijrTitle: "Project Advisor - Informática Júnior (Junior Enterprise)",
+                ijrDesc1: "Development of websites and web systems using agile methodologies (Scrum, Kanban).",
+                educationTitle: "Education",
+                isDate: "2025 - Present",
+                degreeIS: "Bachelor of Science in Information Systems",
+                csDate: "2020 - 2025",
+                degreeCS: "Bachelor of Science in Computer Science (Incomplete)",
+                university: "Federal University of Minas Gerais (UFMG)",
+                degreeChem: "Technical Degree in Chemistry integrated with High School",
+                highSchool: "Federal Center for Technological Education of Minas Gerais (CEFET-MG)",
+                chemInternship: "Including an internship in laboratory maintenance, substance preparation, and analytical research assays (2018).",
+                coursesTitle: "Courses & Languages",
+                udemyTitle: "Relevant Courses (Udemy)",
+                udemyCourse1: "100 Days of Code: The Complete Python Bootcamp",
+                udemyCourse2: "100 Days of Code: The Complete Full-Stack Web Development",
+                languagesTitle: "Languages",
+                portuguese: "Portuguese (Native)",
+                english: "English (Advanced, Courses from 2012-2016)",
+            }
+        };
+
+        const changeLanguage = () => {
+            currentLang = currentLang === 'pt' ? 'en' : 'pt';
+            
+            document.documentElement.lang = currentLang === 'pt' ? 'pt-BR' : 'en';
+
+            document.querySelectorAll('[data-lang-key]').forEach(element => {
+                const key = element.getAttribute('data-lang-key');
+                if (translations[currentLang][key]) {
+                    element.innerHTML = translations[currentLang][key];
+                }
+            });
+
+            langToggle.textContent = currentLang === 'pt' ? 'Switch to English' : 'Mudar para Português';
+        };
+
+        langToggle.addEventListener('click', changeLanguage);
+
+        // Set initial language based on browser preference if desired, otherwise defaults to Portuguese
+        const userLang = navigator.language || navigator.userLanguage; 
+        if(userLang.startsWith('en')) {
+            changeLanguage();
+        }
+    </script>
+</body>
+</html>
+
